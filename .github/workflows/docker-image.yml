@@ -13,7 +13,7 @@ on:
 jobs:
   release:
     name: Release Docker images
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     permissions:
       packages: write
       contents: write
