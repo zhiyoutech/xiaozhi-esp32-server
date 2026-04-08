@@ -12,7 +12,7 @@ on:
 jobs:
   build-base:
     name: Build and push server base image
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     permissions:
       packages: write
       contents: read
